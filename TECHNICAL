@@ -1,0 +1,85 @@
+
+# BARSIK — Technical Documentation
+
+## 1. Blockchain Infrastructure
+
+BARSIK is a cryptocurrency deployed on the Solana blockchain using the SPL token standard.
+
+Token balances, transfers and supply information can be independently verified through Solana blockchain explorers.
+
+## 2. Exchange Integration
+
+BARSIK uses the Solana network for token transfers.
+
+Exchange integration should follow the applicable SPL token deposit, withdrawal and custody procedures.
+
+Before integration, exchanges should independently verify:
+
+- Official token mint address
+- Token decimals
+- Current token supply
+- Mint authority status
+- Freeze authority status
+- Applicable token program
+
+## 3. Gaming Infrastructure
+
+The BARSIK gaming ecosystem is developed using the Godot 4 game engine.
+
+### BARSIK KART
+
+Current public beta features:
+
+- Real-time 3D racing
+- Vehicle physics
+- AI-controlled opponents
+- Character selection
+- Power-up system
+- Championship management
+- Windows and Android native applications
+- Application version management
+
+### Distribution Infrastructure
+
+- Official gaming website
+- Cloudflare infrastructure
+- Cloudflare R2 application hosting
+- Version-controlled application distribution
+
+## 4. Future Multiplayer Infrastructure
+
+Planned development includes:
+
+- Online multiplayer racing
+- Dedicated game servers
+- Real-time player synchronization
+- Competitive matchmaking
+- Tournament management
+- Leaderboards
+
+These features are currently planned or under development.
+
+## 5. Future Blockchain Integration
+
+Potential blockchain-related gaming features include:
+
+- Wallet connectivity
+- Token-based community incentives
+- Tournament reward distribution
+- Ecosystem participation mechanisms
+- Token buyback and burn mechanisms
+
+These features remain subject to technical development, security assessment and regulatory requirements.
+
+## 6. Source Code Policy
+
+The proprietary gaming source code is maintained separately from this public documentation repository.
+
+This repository provides technical information for exchanges, ecosystem partners and community members.
+
+## 7. Official Resources
+
+- Website: https://barsik.cc
+- Gaming platform: https://kart.barsik.cc
+- Solana explorer: https://solscan.io
+- X: https://x.com/BarsikOnSolana
