@@ -1,0 +1,77 @@
+
+# BARSIK — Security Policy
+
+## 1. Blockchain Security
+
+BARSIK operates on the Solana blockchain using the SPL token standard.
+
+Token transactions, balances and supply information are publicly verifiable through blockchain explorers.
+
+Exchange integration teams should independently verify:
+
+- Official token mint address
+- Mint authority status
+- Freeze authority status
+- Token supply and decimals
+- Applicable token program
+
+## 2. Gaming Security
+
+The BARSIK gaming ecosystem aims to prioritize:
+
+- Secure application distribution
+- Protection of user information
+- Application integrity
+- Vulnerability identification
+- Regular software improvements
+- Secure future multiplayer infrastructure
+
+## 3. Official Application Distribution
+
+Users should download BARSIK games exclusively through the official gaming website:
+
+https://kart.barsik.cc
+
+Users should exercise caution when downloading applications from unofficial sources.
+
+## 4. Responsible Disclosure
+
+Security researchers and community members are encouraged to privately report potential vulnerabilities affecting the BARSIK ecosystem.
+
+Reports should include:
+
+- Description of the vulnerability
+- Affected component
+- Steps to reproduce
+- Potential impact
+- Supporting evidence
+
+Please avoid publicly disclosing sensitive vulnerabilities before they have been reviewed.
+
+## 5. Wallet Security
+
+Users should never disclose:
+
+- Private keys
+- Wallet recovery phrases
+- Account passwords
+- Authentication codes
+
+BARSIK representatives will never request wallet recovery phrases or private keys.
+
+## 6. Security Audits
+
+This repository does not claim that BARSIK or its gaming applications have undergone an independent security audit.
+
+Any future audit reports will be published through official project channels.
+
+## 7. Transparency
+
+BARSIK aims to maintain transparent communication regarding ecosystem development, security concerns and publicly verifiable blockchain activity.
+
+## 8. Official Channels
+
+- Website: https://barsik.cc
+- Gaming: https://kart.barsik.cc
+- X: https://x.com/BarsikOnSolana
+- Contact: team@barsik.cc
