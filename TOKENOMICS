@@ -20,6 +20,31 @@
 
 The token supply is publicly verifiable on the Solana blockchain.
 
+
+## Verified Token Specifications
+
+- Network: Solana Mainnet
+- Token standard: SPL Token
+- Launch date: November 13, 2024
+- Maximum reported supply: 1,000,000,000 BARSIK
+- Decimals: 6
+- Token extensions: None
+
+## Blockchain Verification
+
+Solscan:
+https://solscan.io/token/7ZqzGzTNg5tjK1CHTBdGFHyKjBtXdfvAobuGgdt4pump
+
+CoinMarketCap:
+https://coinmarketcap.com/currencies/hasbullas-cat/
+
+CoinGecko:
+https://www.coingecko.com/en/coins/hasbulla-s-cat
+
+Current supply and holder statistics are dynamic
+and can be independently verified through
+the blockchain explorer.
+
 ## Burn Program
 
 BARSIK has established a community-driven token burn initiative.
